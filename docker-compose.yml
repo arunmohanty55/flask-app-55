@@ -21,8 +21,7 @@ services:
       timeout: 5s
 
   flaskapp:
-     build:
-       context: .
+     image: arunmohanty55/two-tier-flask-app:latest
      container_name: flask_app
      environment:
        MYSQL_HOST: mysql
